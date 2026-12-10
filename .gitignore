@@ -13,6 +13,9 @@ venv/
 .vscode/
 .idea/
 
+data/processed/cleaned/*.csv
+data/processed/enriched/*.csv
+
 # Environment variables
 .env
 
