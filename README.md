@@ -63,6 +63,7 @@ sa clôture ?
 - **Nombre d'opportunités :** 8 800
 - **Période des clôtures :** mars à décembre 2017
 
+
 ### Fichiers de données
 
 | Fichier | Description |
@@ -387,6 +388,15 @@ complémentaire.
 
 Les résultats de la validation globale seront actualisés
 après la vérification complète de cette nouvelle version.
+
+## Dépôt GitHub
+
+Le code source complet du projet, les données, le notebook
+et les modules Python sont disponibles dans le dépôt GitHub
+public suivant :
+
+**Lien du dépôt :**
+[CRM Sales Opportunities Analysis](https://github.com/Mariem-Mallek/crm-sales-opportunities-analysis)
 
 ## Utilisation de l'intelligence artificielle
 
