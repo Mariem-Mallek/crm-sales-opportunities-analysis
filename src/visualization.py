@@ -372,3 +372,46 @@ def plot_cycle_vs_value(df, correlation_table):
            ylabel="Montant de la vente ($, échelle log)")
     ax.legend(title="Gamme", loc="upper left", bbox_to_anchor=(1.01, 1))
     return fig
+
+
+def plot_tree_depth_performance(results):
+    """Visualiser les performances selon la profondeur de l'arbre."""
+
+    fig, ax = plt.subplots(figsize=(10, 6))
+
+    depths = results["max_depth"].astype(str)
+
+    ax.plot(
+        depths,
+        results["train"] * 100,
+        marker="o",
+        label="Train Accuracy"
+    )
+
+    ax.plot(
+        depths,
+        results["test"] * 100,
+        marker="s",
+        label="Test Accuracy"
+    )
+
+    ax.axhline(
+        y=results["baseline"].iloc[0] * 100,
+        color="gray",
+        linestyle="--",
+        label="Baseline"
+    )
+
+    ax.set_title(
+        "Decision Tree Performance by Maximum Depth"
+    )
+
+    ax.set_xlabel("Maximum Depth")
+    ax.set_ylabel("Accuracy (%)")
+
+    ax.legend()
+    ax.grid(alpha=0.3)
+
+    fig.tight_layout()
+
+    return fig
